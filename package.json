@@ -1,0 +1,32 @@
+{
+  "name": "@ingreio/sendified",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/JavaScript SDK for Sendified (email, push, and webhook verification)",
+  "license": "MIT",
+  "homepage": "https://www.sendified.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ingreio/sendified-ts.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
